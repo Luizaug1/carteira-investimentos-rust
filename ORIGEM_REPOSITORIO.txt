@@ -1,0 +1,5 @@
+Projeto-base DIO:
+https://github.com/digitalinnovationone/rust-fullstack-carteira-investimentos
+
+Esta copia foi preparada com documentacao e scripts locais para Windows/PowerShell.
+Nenhum historico Git foi incluido no ZIP.
